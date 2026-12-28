@@ -1,10 +1,12 @@
 # Build a mailbox for Santa
 
+**[Read the full build story and watch a letter drop on hiimandy.com](https://www.hiimandy.com/woodworking/christmas-mailbox)**
+
 Slide an envelope through the slot. The *Received* window lights up for five seconds and the mailbox plays a recording. If a second kid drops a letter in three seconds later, the window stays lit longer and the song gets to finish.
 
-**[Stage 5](firmware/stage5-lights.yaml) is the complete offline mailbox.** It needs no Wi-Fi, website, account or Home Assistant. The earlier stages let you test one part at a time.
+**[Stage 5](firmware/stage5-lights.yaml) is the complete offline mailbox.** It needs no Wi-Fi, website, account or Home Assistant. The earlier stages let you test one part at a time. [Optional Wi-Fi](OPTIONAL-WIFI.md) lets the board report a drop to your own website.
 
-[Watch our mailbox in action](https://www.hiimandy.com/woodworking/christmas-mailbox) · [Shop the parts](https://www.hiimandy.com/woodworking/christmas-mailbox/parts) · [Print the wiring guide](hardware/mailbox-wiring-and-parts.pdf) · [Parts CSV](hardware/mailbox-parts.csv)
+[Shop the parts](https://www.hiimandy.com/woodworking/christmas-mailbox/parts) · [Print the wiring guide](hardware/mailbox-wiring-and-parts.pdf) · [Parts CSV](hardware/mailbox-parts.csv)
 
 ## Start with an envelope on the bench
 
