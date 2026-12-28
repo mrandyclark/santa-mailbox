@@ -6,7 +6,7 @@ Slide an envelope through the slot. The *Received* window lights up for five sec
 
 **[Stage 5](firmware/stage5-lights.yaml) is the complete offline mailbox.** It needs no Wi-Fi, website, account or Home Assistant. The earlier stages let you test one part at a time. [Optional Wi-Fi](OPTIONAL-WIFI.md) lets the board report a drop to your own website.
 
-[Shop the parts](https://www.hiimandy.com/woodworking/christmas-mailbox/parts) · [Print the wiring guide](hardware/mailbox-wiring-and-parts.pdf) · [Parts CSV](hardware/mailbox-parts.csv)
+[Install via USB](https://www.hiimandy.com/woodworking/christmas-mailbox#firmware) · [Shop the parts](https://www.hiimandy.com/woodworking/christmas-mailbox/parts) · [Print the wiring guide](hardware/mailbox-wiring-and-parts.pdf) · [Parts CSV](hardware/mailbox-parts.csv)
 
 ## Start with an envelope on the bench
 
@@ -31,6 +31,20 @@ For Stages 4 and 5, put your own recording on a FAT32 microSD card in a folder n
 In [audio-playback.yaml](firmware/audio-playback.yaml), set `mailbox_volume` to suit your speaker. Our outdoor setting was 27 out of 30. Start lower on the bench. Set `mailbox_audio_lockout` a little longer than your clip. Our recording ran just under 11 seconds, so we used 12 seconds. The player’s return wire is unused, so this timer tells the board when it can play again.
 
 ## Install the firmware
+
+### From your browser
+
+For the 16 MB ESP32-S3 board in the parts list, [open the USB installer](https://www.hiimandy.com/woodworking/christmas-mailbox#firmware) in desktop Chrome or Edge. It installs the complete offline mailbox from [Stage 5 at 8550f7a](https://github.com/mrandyclark/santa-mailbox/tree/8550f7a2837a97fb471411f405b7d1fdd24bd8cb/firmware). You can skip the Python setup below.
+
+1. Unplug the standalone power adapter. Use a USB data cable to connect your computer to the board’s **COM** port.
+2. Click **Connect via USB**, choose the board and select **Install Santa’s mailbox**.
+3. Leave **Erase device** unchecked unless you intend to clear all data. Confirm the install only on the board you want to reprogram. Keep it connected until installation finishes.
+
+The installer replaces the existing firmware, including any previous Wi-Fi build. The sound comes from [your own microSD card](#give-it-a-voice). Once everything is wired up, [try two letters](#try-two-letters).
+
+### From source
+
+Use this route for individual test stages, changes to the pins or timers, or the optional Wi-Fi build.
 
 We used Python 3.13 and ESPHome 2026.10.2. From the extracted project folder on macOS or Linux, run these commands once to set up ESPHome.
 
