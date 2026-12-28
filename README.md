@@ -6,7 +6,13 @@ Slide an envelope through the slot. The *Received* window lights up for five sec
 
 **[Stage 5](firmware/stage5-lights.yaml) is the complete offline mailbox.** It needs no Wi-Fi, website, account or Home Assistant. The earlier stages let you test one part at a time. [Optional Wi-Fi](OPTIONAL-WIFI.md) lets the board report a drop to your own website.
 
-[Install via USB](https://www.hiimandy.com/woodworking/christmas-mailbox#firmware) · [Shop the parts](https://www.hiimandy.com/woodworking/christmas-mailbox/parts) · [Print the wiring guide](hardware/mailbox-wiring-and-parts.pdf) · [Parts CSV](hardware/mailbox-parts.csv)
+[Install via USB](https://www.hiimandy.com/woodworking/christmas-mailbox#firmware) · [Shop the parts](https://www.hiimandy.com/woodworking/christmas-mailbox/parts) · [Print the wiring guide](hardware/mailbox-wiring-and-parts.pdf) · [Full parts CSV](hardware/mailbox-parts.csv)
+
+## Shopping for one mailbox
+
+Upload the [DigiKey CSV](hardware/mailbox-digikey.csv) to [DigiKey My Lists](https://www.digikey.com/en/mylists/). It has 14 part numbers with quantities for a single build, including the six individual resistors. The PUI speaker has wire leads, so you can skip the JST adapter.
+
+Use the [full shopping list](https://www.hiimandy.com/woodworking/christmas-mailbox/parts#parts) for the controller, terminal adapter, LED strip, USB-C power plug, microSD card, wire and mounting supplies. I marked the alternatives I haven’t tested in my own box.
 
 ## Start with an envelope on the bench
 
