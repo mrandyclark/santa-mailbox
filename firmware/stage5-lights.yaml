@@ -1,0 +1,34 @@
+# Combined bench test; retains stage4 audio and onboard diagnostic LED.
+# DFR0457 cable: green -> GPIO5, red -> 3V3, black -> GND.
+# Driver VIN and load return use direct supply distribution, not breadboards.
+packages:
+  audio: !include stage4-audio.yaml
+
+output:
+  - platform: gpio
+    id: strip_control
+    pin: GPIO5
+
+light:
+  - platform: binary
+    id: mail_received_strip
+    name: "Mail Received Strip"
+    output: strip_control
+    restore_mode: ALWAYS_OFF
+
+binary_sensor:
+  - id: !extend mail_beam
+    on_press:
+      - script.execute: strip_feedback
+
+script:
+  - id: strip_feedback
+    # Match the onboard green diagnostic: a fresh block restarts the timer.
+    # Audio retains its separate 12-second lockout from audio-playback.yaml.
+    mode: restart
+    then:
+      - logger.log: "Light test: strip ON for five seconds"
+      - light.turn_on: mail_received_strip
+      - delay: 5s
+      - light.turn_off: mail_received_strip
+      - logger.log: "Light test: strip OFF"

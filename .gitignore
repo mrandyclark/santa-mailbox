@@ -1,0 +1,19 @@
+**/secrets.yaml
+.env*
+.venv/
+.esphome/
+.platformio/
+__pycache__/
+*.pyc
+*.log
+*.bin
+*.elf
+*.mp3
+.DS_Store
+
+# Local project files
+validation/
+audio/
+output/
+*.map
+.idea/

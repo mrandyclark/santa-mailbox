@@ -1,0 +1,30 @@
+# Shared by normal sensor firmware and the temporary indoor audio test.
+# GPIO17 -> AUDIO TX -> 1k resistor -> AUDIO RX -> player RX.
+# Player TX is unused, so playback lockout uses the measured file duration.
+substitutions:
+  mailbox_volume: "27"
+  mailbox_audio_lockout: 12s
+
+uart:
+  id: audio_uart
+  tx_pin: GPIO17
+  baud_rate: 9600
+
+dfplayer:
+  id: mailbox_player
+  uart_id: audio_uart
+
+script:
+  - id: test_chime
+    mode: single
+    then:
+      - dfplayer.set_volume:
+          id: mailbox_player
+          volume: ${mailbox_volume}
+      - delay: 200ms
+      - logger.log: "Audio: requesting /mp3/0001.mp3 at volume ${mailbox_volume}/30"
+      - dfplayer.play_mp3:
+          id: mailbox_player
+          file: 1
+      # Prepared Jingle Bells file is 10.74 seconds including MP3 padding.
+      - delay: ${mailbox_audio_lockout}

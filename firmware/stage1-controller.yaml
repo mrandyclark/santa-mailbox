@@ -1,0 +1,25 @@
+# Bare controller only. Connect the Mac to the port marked COM.
+# No Wi-Fi, Home Assistant, or external components are required.
+esphome:
+  name: north-pole-mailbox
+  friendly_name: North Pole Mailbox
+
+esp32:
+  variant: esp32s3
+  flash_size: 16MB
+  framework:
+    type: esp-idf
+
+logger:
+  hardware_uart: UART0
+  baud_rate: 115200
+  level: DEBUG
+
+interval:
+  - interval: 5s
+    then:
+      - logger.log:
+          level: INFO
+          tag: mailbox
+          format: "Controller alive; uptime=%lu seconds"
+          args: ['(unsigned long) (millis() / 1000)']

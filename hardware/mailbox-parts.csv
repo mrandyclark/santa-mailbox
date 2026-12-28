@@ -1,0 +1,34 @@
+﻿Group,Part,Use per mailbox,Source,Item URL,Notes,DigiKey ordered qty,DigiKey line total USD (Nov 2026)
+Controller & sensor,ESP32-S3 N16R8 board,1,Amazon,https://www.amazon.com/dp/B0FVD5FQ79,"HW678, 16 MB flash, 8 MB PSRAM. Use a 44-pin board with fitted headers and USB-C COM.",,
+Controller & sensor,YD-ESP32-S3 screw terminal adapter,1,Alternative,https://www.phippselectronics.com/product/esp32-s3-expansion-adapter-board-gpio-breakout/,"Check board spacing and the 3V3, GND, 4 and 17 pin labels. This is a matching alternative.",,
+Controller & sensor,Heluok 50 cm IR break-beam pair,1 pair,Amazon,https://www.amazon.com/dp/B0HGQFFFC3,"Heluok 20260014. Two-wire emitter and three-wire receiver, both on 5 V. Keep dry.",,
+Controller & sensor,BOJACK ¼ W resistor assortment,1 kit,Amazon,https://www.amazon.com/dp/B08FD1XVL6,"Three 1 kΩ, two 10 kΩ and one 4.7 kΩ cover the divider, pull-up, serial line and bleeder.",,
+Controller & sensor,HUAREW breadboards & jumpers,1 kit,Amazon,https://www.amazon.com/dp/B09VKYLYN7,Jumper wires mate with the driver and sensor plugs. Both breadboards came out after testing.,,
+Light & sound,BTF-LIGHTING 5 V FCOB strip,1 roll,Amazon,https://www.amazon.com/dp/B09Y1QYCYZ,"1 m, 8 mm, 3000 K, 320 LEDs/m. I kept the strip and removed its USB dimmer.",,
+Light & sound,DFRobot DFR0457 MOSFET driver,1,DigiKey,https://www.digikey.com/en/products/detail/dfrobot/DFR0457/7087194,Includes the three-wire Gravity cable. This is the board that switched the strip in the finished build.,1,3.90
+Light & sound,MP3-TF-16P player,1,Amazon,https://www.amazon.com/dp/B0CH2WZT5Q,My module reads V3.0. Check the pin names on the socket side and look for soldered headers.,,
+Light & sound,"CQRobot 8 Ω, 3 W speaker",1,Amazon,https://www.amazon.com/dp/B0738NLFTG,One enclosed speaker with a two-pin JST-PH plug. The other speaker in the pack was a spare.,,
+Light & sound,Adafruit 3814 speaker lead,1,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/3814/9380221,Mating two-pin JST-PH connector with bare leads. Check polarity against the actual speaker.,1,0.75
+Light & sound,32 GB microSD card,1,Example,https://www.adafruit.com/product/6010,FAT32. The player reads /mp3/0001.mp3. Supply your own audio file.,,
+Light & sound,1N4001G-T diode,1,DigiKey,https://www.digikey.com/en/products/detail/diodes-incorporated/1N4001G-T/45749,"One in series with the player supply, band toward AUDIO +. The order included a spare.",2,0.58
+Light & sound,Panasonic EEU-FR1A471,1,DigiKey,https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1A471/9921021,"470 µF, 10 V, polarized. One across the audio supply. Two ordered, only one confirmed installed.",2,1.42
+Power supply,"BTF-LIGHTING 5 V, 3 A supply",1,Amazon,https://www.amazon.com/dp/B089GWVT61,"Center-positive Class 2 adapter with a 5.5 × 2.1 mm plug. Indoor, dry locations only.",,
+Power supply,Barrel jack to screw terminals,1,Example,https://www.adafruit.com/product/368,Female 5.5 × 2.1 mm. Check the power supply package before buying this separately.,,
+Power supply,USB-C male power adapter,1,Amazon,https://www.amazon.com/dp/B0GYHRM564,5 V two-terminal plug for the board’s COM port. Unplug it before connecting a computer.,,
+Wire & junctions,WAGO 222-415 lever connectors,13,DigiKey,https://www.digikey.com/en/products/detail/wago-corporation/222-415/13549571,13 five-port connectors plus two spares. Use one port per conductor.,15,14.46
+Wire & junctions,Adafruit 1311 hookup wire,1 kit,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1311/6198255,"22 AWG for short, fixed power runs and bridges. Use flexible cable where wires move.",1 kit,15.95
+Wire & junctions,Adafruit 1950 female jumpers,1 pack,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1950/6827084,"20 leads, 6 in. Female ends fit the player. Keep these off main power and LED strip feeds.",1 pack,1.95
+Mounting & protection,Lidded electronics enclosure,1,Example,https://www.vevor.com/electrical-enclosure-c_10749/vevor-outdoor-electrical-junction-box-13-78-x-9-84-x-5-90-in-abs-plastic-electrical-enclosure-box-with-hinged-cover-stainless-steel-latch-ip67-dustproof-waterproof-for-outdoor-electrical-projects-p_010661475587,I used a plastic tub. This enclosure with a mounting plate is an alternative. Measure for fit first.,,
+Mounting & protection,Cable entry glands,To fit,Example,https://www.adafruit.com/product/761,Match jacket and hole size. A PG9 example fits a round cable 4 to 6.4 mm across.,,
+Mounting & protection,Insulated mounting hardware,1 set,Example,https://www.adafruit.com/product/3299,Nylon standoffs and screws for the mounting plate. Check hole size before choosing M2.5.,,
+Mounting & protection,Cable ties & mounting bases,1 pack,Example,https://www.homedepot.com/p/330184304,Support cable runs away from the letter path. Provide strain relief where the wires enter the box.,,
+Mounting & protection,Heat-shrink tubing,1 pack,Example,https://www.adafruit.com/product/4559,Insulate exposed component legs and splices. Size to the actual leads.,,
+Mounting & protection,Double-sided foam pads,To fit,Example,https://www.adafruit.com/product/5019,"For light parts on clean, dry surfaces. Keep the two beam heads aligned and the speaker clear.",,
+Mounting & protection,BTF 8 mm two-pin FCOB clips,Optional,Amazon,https://www.amazon.com/dp/B09W8L842N,I bought the kit. The strip had usable leads. Only buy clips if you need to reconnect cut tape.,,
+Tools & setup,USB data cable,1,Example,https://www.adafruit.com/product/4474,Use a data-capable cable for flashing the ESP32. Choose the host connector for your computer.,,
+Tools & setup,microSD reader,1,Example,https://www.adafruit.com/product/5212,Any compatible reader you have will do. This example uses USB-C.,,
+Tools & setup,Klein MM300 multimeter,1,Example,https://www.homedepot.com/p/206517192,"I checked polarity, voltage and continuity with this meter. Use equivalents you already own.",,
+Tools & setup,Fine wire stripper,1,Example,https://www.homedepot.com/p/100352112,Choose a tool that handles both the 22 AWG wire and the fine jumper leads.,,
+Tools & setup,Precision screwdriver set,1,Example,https://www.homedepot.com/p/323310187,Match the small terminal screws. Give each wire a gentle tug with the power disconnected.,,
+Order notes,XY-MOS switching boards,Skip,Reference,https://www.amazon.com/dp/B0FMJH3DML,The control pads needed soldering. The DFR0457 replaced these boards.,,
+Order notes,Amazon 44-pin expansion listing,Check,Reference,https://www.amazon.com/dp/B0GFP5Q122,The description mentions a pin expander. Check for 44 screw terminals before buying.,,

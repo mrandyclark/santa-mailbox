@@ -1,0 +1,28 @@
+# Bench test: divided receiver output at c16 -> GPIO4, common ground.
+# Power ESP32 via COM USB before powering the sensor; sensor off first.
+packages:
+  controller: !include stage1-controller.yaml
+
+binary_sensor:
+  - platform: gpio
+    id: mail_beam
+    name: "Mail Beam Blocked"
+    pin:
+      number: GPIO4
+      mode:
+        input: true
+        pullup: false
+        pulldown: false
+      inverted: true
+    filters:
+      - delayed_on_off: 10ms
+    on_press:
+      - logger.log:
+          level: INFO
+          tag: mailbox
+          format: "Beam BLOCKED"
+    on_release:
+      - logger.log:
+          level: INFO
+          tag: mailbox
+          format: "Beam CLEAR"

@@ -1,0 +1,19 @@
+# Normal mailbox behavior plus best-effort, authenticated trigger reports.
+packages:
+  connected_mailbox: !include stage6-wifi.yaml
+
+external_components:
+  - source:
+      type: local
+      path: components
+    components: [mailbox_reporter]
+
+mailbox_reporter:
+  - id: mailbox_events
+    url: !secret mailbox_event_url
+    token: !secret mailbox_event_token
+
+binary_sensor:
+  - id: !extend mail_beam
+    on_press:
+      - lambda: id(mailbox_events).report();

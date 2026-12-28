@@ -1,0 +1,33 @@
+# Normal mailbox behavior plus Wi-Fi connection and signal diagnostics.
+# No HTTP endpoint, API server, or automatic audio test is configured.
+packages:
+  mailbox: !include stage5-lights.yaml
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  # Keep local sensor/audio/light operation running when Wi-Fi is absent.
+  reboot_timeout: 0s
+  on_connect:
+    - logger.log:
+        level: INFO
+        tag: mailbox_wifi
+        format: "Wi-Fi connected; local mailbox operation remains active"
+  on_disconnect:
+    - logger.log:
+        level: WARN
+        tag: mailbox_wifi
+        format: "Wi-Fi disconnected; local mailbox operation continues"
+
+sensor:
+  - platform: wifi_signal
+    id: mailbox_wifi_signal
+    name: "Mailbox Wi-Fi signal"
+    update_interval: 15s
+    on_value:
+      then:
+        - logger.log:
+            level: INFO
+            tag: mailbox_wifi
+            format: "Wi-Fi signal: %.0f dBm"
+            args: ['x']

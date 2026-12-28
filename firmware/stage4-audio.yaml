@@ -1,0 +1,12 @@
+# Bench test: retain the proven sensor and onboard LED feedback.
+# GPIO17 -> AUDIO TX -> existing 1k UART resistor -> AUDIO RX -> player RX.
+# Player TX is unused. Audio supply was measured at 4.46-4.51 V without
+# the player; verify again under playback load. Strip driver is not connected.
+packages:
+  feedback: !include stage3-feedback.yaml
+  playback: !include audio-playback.yaml
+
+binary_sensor:
+  - id: !extend mail_beam
+    on_press:
+      - script.execute: test_chime
